@@ -9,6 +9,7 @@ namespace oop_session03
         public string CenterName { get; set; }
 
         private Shipment[] shipments;
+        public Driver Driver { get; set; }
 
         public DeliveryCenter()
         {
