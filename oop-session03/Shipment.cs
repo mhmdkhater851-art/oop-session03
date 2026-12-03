@@ -114,6 +114,18 @@ namespace oop_session03
             Console.WriteLine($"---Tracking Code: {TrackingCode} \n Description: {Description} \n Weight: {Weight} \n KG Delivery Fee: {DeliveryFee} \n EGP Destination: {Destination.GetFullAddress()} \n Estimated Cost: {EstimatedCost} EGP");
         }
 
+        public decimal UpdateWeight(decimal newWeight)
+        {
+            if (newWeight > 0)
+                Weight = newWeight;
+            return weight;
+        }
+        public decimal UpdateWeight(decimal newWeight , decimal packingWeight)
+        {
+            if (newWeight > 0 && packingWeight>=0)
+                Weight = newWeight + packingWeight;
+            return weight;
+        }
         #endregion
     }
 }
