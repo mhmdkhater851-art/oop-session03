@@ -60,5 +60,9 @@ namespace oop_session03
             Console.WriteLine($" DestinationCountry: {DestinationCountry} \n CustomsFee: {CustomsFee} EGP");
             Console.WriteLine("\n-----------------------------------------------\n");
         }
+        public virtual void GenerateCustomsReport()
+        {
+            Console.WriteLine($"Customs Report for {DestinationCountry}: Fee = {CustomsFee} EGP");
+        }
     }
 }
